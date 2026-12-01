@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-01T22:31:00Z",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-02|E0|chelsea|crystal palace",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.04,
+          "likelihood": 62.9,
+          "confidence": 79
+        },
+        {
+          "key": "BTTS",
+          "score": 68.98,
+          "likelihood": 61.21,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02|E0|newcastle united|manchester united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.5,
+          "likelihood": 58.31,
+          "confidence": 83
+        }
+      ]
+    }
+  ]
+}
