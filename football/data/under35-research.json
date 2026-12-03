@@ -47,7 +47,7 @@
     "verifiedResearchEdges": null
   },
   "exclusions": {
-    "not_settled": 28
+    "not_settled": 29
   },
   "minimumProbabilityThresholds": {
     "55": {
