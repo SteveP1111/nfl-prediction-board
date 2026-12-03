@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-03T22:27:00Z",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-04|E1|sheffield united|west ham",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.65,
+          "likelihood": 61.3,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04|EC|wealdstone|woking",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 72.25,
+          "likelihood": 68.85,
+          "confidence": 76
+        },
+        {
+          "key": "BTTS",
+          "score": 70.58,
+          "likelihood": 67.46,
+          "confidence": 74
+        }
+      ]
+    }
+  ]
+}
