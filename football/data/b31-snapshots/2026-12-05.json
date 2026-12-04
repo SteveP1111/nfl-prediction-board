@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-05",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-04T22:31:00Z",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-05|E0|chelsea|liverpool",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.8,
+          "likelihood": 62.88,
+          "confidence": 81
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.56,
+          "likelihood": 62.14,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|E0|leeds united|ipswich town",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.84,
+          "likelihood": 57.5,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|E0|manchester united|coventry city",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.76,
+          "likelihood": 64.76,
+          "confidence": 78
+        },
+        {
+          "key": "BTTS",
+          "score": 68.72,
+          "likelihood": 63.4,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|E1|bolton|blackburn rovers",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.61,
+          "likelihood": 61.24,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|E1|middlesbrough|derby county",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 68.58,
+          "likelihood": 63.89,
+          "confidence": 74
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|E1|cardiff city|lincoln city",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.16,
+          "likelihood": 63.1,
+          "confidence": 79
+        },
+        {
+          "key": "BTTS",
+          "score": 69.41,
+          "likelihood": 63.18,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|E3|tranmere rovers|salford city",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.41,
+          "likelihood": 61.29,
+          "confidence": 80
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|EC|worthing|boston united",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.85,
+          "likelihood": 66.35,
+          "confidence": 76
+        },
+        {
+          "key": "BTTS",
+          "score": 69.83,
+          "likelihood": 65.32,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05|EC|yeovil town|hartlepool united",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 74.12,
+          "likelihood": 70.61,
+          "confidence": 78
+        },
+        {
+          "key": "BTTS",
+          "score": 73.1,
+          "likelihood": 68.77,
+          "confidence": 78
+        },
+        {
+          "key": "Home Win",
+          "score": 64.33,
+          "likelihood": 57.5,
+          "confidence": 73
+        }
+      ]
+    }
+  ]
+}
