@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-05T22:34:00Z",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-06|E0|newcastle united|sunderland",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.04,
+          "likelihood": 59.61,
+          "confidence": 82
+        }
+      ]
+    }
+  ]
+}
