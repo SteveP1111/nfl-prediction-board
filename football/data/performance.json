@@ -19,7 +19,7 @@
   "b31Note": "B3.1 records include only dated imported/frozen qualifiers; do not mix with independent model totals.",
   "byDivision": {
     "E0": {
-      "total": 65,
+      "total": 66,
       "wins": 0
     },
     "E1": {
@@ -41,56 +41,56 @@
   },
   "markets": {
     "away_win": {
-      "brier": 0.2003,
-      "hitRate": 0.2872,
+      "brier": 0.2,
+      "hitRate": 0.2865,
       "hits": 110,
-      "predictions": 383
+      "predictions": 384
     },
     "btts": {
-      "brier": 0.2497,
-      "hitRate": 0.5561,
-      "hits": 213,
-      "predictions": 383
+      "brier": 0.2498,
+      "hitRate": 0.5573,
+      "hits": 214,
+      "predictions": 384
     },
     "draw": {
-      "brier": 0.1815,
-      "hitRate": 0.2402,
-      "hits": 92,
-      "predictions": 383
+      "brier": 0.1824,
+      "hitRate": 0.2422,
+      "hits": 93,
+      "predictions": 384
     },
     "home_win": {
-      "brier": 0.2414,
-      "hitRate": 0.4726,
+      "brier": 0.2413,
+      "hitRate": 0.4714,
       "hits": 181,
-      "predictions": 383
+      "predictions": 384
     },
     "no_btts": {
-      "brier": 0.2497,
-      "hitRate": 0.4439,
+      "brier": 0.2498,
+      "hitRate": 0.4427,
       "hits": 170,
-      "predictions": 383
+      "predictions": 384
     },
     "over25": {
-      "brier": 0.2483,
-      "hitRate": 0.5457,
+      "brier": 0.2482,
+      "hitRate": 0.5443,
       "hits": 209,
-      "predictions": 383
+      "predictions": 384
     },
     "over35": {
-      "brier": 0.2173,
-      "hitRate": 0.3133,
+      "brier": 0.2169,
+      "hitRate": 0.3125,
       "hits": 120,
-      "predictions": 383
+      "predictions": 384
     },
     "under25": {
-      "brier": 0.2483,
-      "hitRate": 0.4543,
-      "hits": 174,
-      "predictions": 383
+      "brier": 0.2482,
+      "hitRate": 0.4557,
+      "hits": 175,
+      "predictions": 384
     }
   },
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-  "totalSettledGames": 383,
-  "totalSnapshots": 31,
-  "updated": "2026-12-04T10:47:49.704956+00:00"
+  "totalSettledGames": 384,
+  "totalSnapshots": 32,
+  "updated": "2026-12-05T03:01:20.300950+00:00"
 }
