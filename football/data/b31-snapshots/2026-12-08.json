@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-08",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-07T22:57:00Z",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-08|E1|blackburn rovers|norwich city",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.62,
+          "likelihood": 60.3,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|E1|west bromwich albion|cardiff city",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.92,
+          "likelihood": 60.1,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|E1|birmingham city|watford",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 66.55,
+          "likelihood": 60.5,
+          "confidence": 74
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|E1|west ham united|middlesbrough",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.04,
+          "likelihood": 63.6,
+          "confidence": 78
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.75,
+          "likelihood": 61.5,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|EC|boreham wood|sutton united",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.0,
+          "likelihood": 64.9,
+          "confidence": 76
+        },
+        {
+          "key": "Home Win",
+          "score": 66.63,
+          "likelihood": 62.8,
+          "confidence": 71
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|EC|eastleigh|afc hornchurch",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.93,
+          "likelihood": 65.5,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.69,
+          "likelihood": 66.8,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|EC|harrogate town|woking",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.23,
+          "likelihood": 64.6,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.49,
+          "likelihood": 65.0,
+          "confidence": 77
+        },
+        {
+          "key": "Home Win",
+          "score": 63.02,
+          "likelihood": 56.0,
+          "confidence": 72
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|EC|solihull moors|worthing",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 65.95,
+          "likelihood": 64.9,
+          "confidence": 67
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.16,
+          "likelihood": 66.4,
+          "confidence": 70
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08|EC|southend united|boston united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.78,
+          "likelihood": 65.5,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.8,
+          "likelihood": 66.3,
+          "confidence": 76
+        }
+      ]
+    }
+  ]
+}
