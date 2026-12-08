@@ -3,7 +3,7 @@
   "model_version": "4.13",
   "history": {
     "encoding": "per-snapshot-base64+gzip",
-    "last_staging_sha256": "46ae7ee7bc0fcf6fced93405c7e86ce353872813ffe00c709e448f66e29c1870",
+    "last_staging_sha256": "fac20886d298f6af1cc8228853784e4fa1a734add4d1c5fe7dd0ec29434f1522",
     "snapshot_count": 14,
     "snapshots": [
       {
@@ -175,15 +175,15 @@
         "tds": 100
       },
       {
-        "id": "2026-W13-dry-run-2026-12-07T09:01:45.372190+00:00",
+        "id": "2026-W13-05:00-2026-12-07T09:01:45.372190+00:00",
         "season": 2026,
         "week": 13,
-        "slot": "dry-run",
+        "slot": "05:00",
         "capturedAt": "2026-12-07T09:01:45.372190+00:00",
-        "path": "data/snapshots/f47ee575949ebc1e511e83c27fac3fe5d7528edc4d84111a74ed1c4ec538d946.txt",
-        "sha256": "f47ee575949ebc1e511e83c27fac3fe5d7528edc4d84111a74ed1c4ec538d946",
-        "uncompressed_bytes": 485563,
-        "encoded_bytes": 67172,
+        "path": "data/snapshots/e2ff839beffdd2009bfb838494b60fed870a573898bf6df42a31b7f5c3fb5750.txt",
+        "sha256": "e2ff839beffdd2009bfb838494b60fed870a573898bf6df42a31b7f5c3fb5750",
+        "uncompressed_bytes": 534514,
+        "encoded_bytes": 71764,
         "games": 14,
         "props": 457,
         "tds": 100
