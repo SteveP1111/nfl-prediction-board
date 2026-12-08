@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-08T23:02:00+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-09|E1|southampton|burnley",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.15,
+          "likelihood": 66.7,
+          "confidence": 74
+        },
+        {
+          "key": "Home Win",
+          "score": 66.22,
+          "likelihood": 60.6,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09|EC|barrow|tamworth",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.58,
+          "likelihood": 61.5,
+          "confidence": 75
+        },
+        {
+          "key": "Home Win",
+          "score": 63.45,
+          "likelihood": 58.7,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09|EC|scunthorpe|fylde",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 71.2,
+          "likelihood": 68.6,
+          "confidence": 74
+        },
+        {
+          "key": "Over 2.5",
+          "score": 71.98,
+          "likelihood": 68.4,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09|EC|yeovil|wealdstone",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.62,
+          "likelihood": 64.2,
+          "confidence": 76
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.27,
+          "likelihood": 63.9,
+          "confidence": 78
+        }
+      ]
+    }
+  ]
+}
