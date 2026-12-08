@@ -3,15 +3,15 @@
     "2026-12-04",
     "2026-12-06"
   ],
-  "refreshed": "2026-12-07T16:54:05.904105+00:00",
+  "refreshed": "2026-12-08T07:16:07.064854+00:00",
   "resultsByLeague": {
-    "E0": 130,
-    "E1": 216,
-    "E2": 203,
-    "E3": 211,
-    "EC": 235
+    "E0": 140,
+    "E1": 228,
+    "E2": 204,
+    "E3": 213,
+    "EC": 243
   },
-  "resultsCount": 995,
+  "resultsCount": 1028,
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
