@@ -9,11 +9,11 @@
       "pricedFixtures": 0
     },
     "E1": {
-      "brier": 0.21629,
-      "hitRate": 0.6939,
-      "hits": 68,
-      "meanPredicted": 0.6745,
-      "n": 98,
+      "brier": 0.21245,
+      "hitRate": 0.7,
+      "hits": 77,
+      "meanPredicted": 0.6767,
+      "n": 110,
       "pricedFixtures": 0
     },
     "E2": {
@@ -33,11 +33,11 @@
       "pricedFixtures": 0
     },
     "EC": {
-      "brier": 0.22619,
-      "hitRate": 0.6282,
-      "hits": 49,
-      "meanPredicted": 0.6219,
-      "n": 78,
+      "brier": 0.22842,
+      "hitRate": 0.6222,
+      "hits": 56,
+      "meanPredicted": 0.6199,
+      "n": 90,
       "pricedFixtures": 0
     }
   },
@@ -47,47 +47,47 @@
     "verifiedResearchEdges": null
   },
   "exclusions": {
-    "not_settled": 44
+    "not_settled": 21
   },
   "minimumProbabilityThresholds": {
     "55": {
-      "brier": 0.21552,
-      "hitRate": 0.6929,
-      "hits": 282,
-      "meanPredicted": 0.6873,
-      "n": 407,
+      "brier": 0.21532,
+      "hitRate": 0.6914,
+      "hits": 298,
+      "meanPredicted": 0.6853,
+      "n": 431,
       "pricedFixtures": 0
     },
     "60": {
-      "brier": 0.21423,
-      "hitRate": 0.6968,
-      "hits": 262,
-      "meanPredicted": 0.6963,
-      "n": 376,
+      "brier": 0.21304,
+      "hitRate": 0.6997,
+      "hits": 275,
+      "meanPredicted": 0.6956,
+      "n": 393,
       "pricedFixtures": 0
     },
     "65": {
-      "brier": 0.21366,
-      "hitRate": 0.6961,
-      "hits": 213,
-      "meanPredicted": 0.7121,
-      "n": 306,
+      "brier": 0.21346,
+      "hitRate": 0.695,
+      "hits": 221,
+      "meanPredicted": 0.7116,
+      "n": 318,
       "pricedFixtures": 0
     },
     "70": {
-      "brier": 0.21868,
-      "hitRate": 0.6879,
-      "hits": 119,
-      "meanPredicted": 0.741,
-      "n": 173,
+      "brier": 0.21383,
+      "hitRate": 0.6983,
+      "hits": 125,
+      "meanPredicted": 0.7406,
+      "n": 179,
       "pricedFixtures": 0
     },
     "75": {
-      "brier": 0.24561,
-      "hitRate": 0.6379,
-      "hits": 37,
+      "brier": 0.24224,
+      "hitRate": 0.6441,
+      "hits": 38,
       "meanPredicted": 0.7783,
-      "n": 58,
+      "n": 59,
       "pricedFixtures": 0
     },
     "80": {
@@ -101,11 +101,11 @@
   },
   "model": "independent-scoreline-only",
   "overall": {
-    "brier": 0.21626,
-    "hitRate": 0.6892,
-    "hits": 286,
-    "meanPredicted": 0.684,
-    "n": 415,
+    "brier": 0.21603,
+    "hitRate": 0.6879,
+    "hits": 302,
+    "meanPredicted": 0.6822,
+    "n": 439,
     "pricedFixtures": 0
   },
   "status": "research_not_verified_edge",

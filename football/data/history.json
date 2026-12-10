@@ -233,13 +233,20 @@
   {
     "date": "2026-12-08",
     "games": 16,
-    "markets": 0,
-    "settled": 0,
-    "wins": 0
+    "markets": 128,
+    "settled": 16,
+    "wins": 55
   },
   {
     "date": "2026-12-09",
     "games": 8,
+    "markets": 64,
+    "settled": 8,
+    "wins": 25
+  },
+  {
+    "date": "2026-12-10",
+    "games": 1,
     "markets": 0,
     "settled": 0,
     "wins": 0
