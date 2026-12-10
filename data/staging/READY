@@ -4,15 +4,7 @@
   "mode": "upsert",
   "payload_sha256": "40203c9c1b87788e4a7f09c446e9e087a1e08ed5a5e2ead5fabfb03c3bf66ca3",
   "snapshot_parts": [
-    "snapshot-001-part-001.json",
-    "snapshot-001-part-002.json",
-    "snapshot-001-part-003.json",
-    "snapshot-001-part-004.json",
-    "snapshot-001-part-005.json",
-    "snapshot-002-part-001.json",
-    "snapshot-002-part-002.json",
-    "snapshot-002-part-003.json",
-    "snapshot-002-part-004.json",
-    "snapshot-002-part-005.json"
+    "snapshot-001.json",
+    "snapshot-002.json"
   ]
 }
