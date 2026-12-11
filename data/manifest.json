@@ -3,7 +3,7 @@
   "model_version": "4.13",
   "history": {
     "encoding": "per-snapshot-base64+gzip",
-    "last_staging_sha256": "6fed8d48003c67a1996f98972bf38c44b964778fae8c10c83bde315198008d73",
+    "last_staging_sha256": "4c96aa3c813db49c37dd2e3cad491bc21d6bd37d87c2e3f0b56b3ba07d45b6bc",
     "snapshot_count": 14,
     "snapshots": [
       {
@@ -189,15 +189,15 @@
         "tds": 100
       },
       {
-        "id": "2026-W14-dry-run-2026-12-10T14:52:57.055955+00:00",
+        "id": "2026-W14-dry-run-2026-12-11T08:26:09.332834+00:00",
         "season": 2026,
         "week": 14,
         "slot": "dry-run",
-        "capturedAt": "2026-12-10T14:52:57.055955+00:00",
-        "path": "data/snapshots/61c6552c10acbcec90a417ce3dc50e94dc5a3a2fd661dec35869e034c97623f0.txt",
-        "sha256": "61c6552c10acbcec90a417ce3dc50e94dc5a3a2fd661dec35869e034c97623f0",
-        "uncompressed_bytes": 375270,
-        "encoded_bytes": 54824,
+        "capturedAt": "2026-12-11T08:26:09.332834+00:00",
+        "path": "data/snapshots/4636ccba1a4b3f87f3a8634e66d78c08c5909866bde5adccac1b750f2bc8b537.txt",
+        "sha256": "4636ccba1a4b3f87f3a8634e66d78c08c5909866bde5adccac1b750f2bc8b537",
+        "uncompressed_bytes": 382981,
+        "encoded_bytes": 55876,
         "games": 15,
         "props": 450,
         "tds": 100
@@ -211,7 +211,7 @@
   ],
   "market_policy": "Sportsbook lines are comparison-only and do not influence model projections.",
   "publication_filter": "All games; top 50 rated player props; every market-lined prop; all Tackles + assists projections; all touchdown candidates per snapshot. Remaining unfiltered model history retained privately.",
-  "published_version": "2026-12-10T145257-055955-0000",
+  "published_version": "2026-12-11T082609-332834-0000",
   "weekly_reviews": [
     {
       "as_of": "2026-09-10T15:00:00+01:00",
