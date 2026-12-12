@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-13",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-12T22:49:00+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-13|E0|coventry city|aston villa",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 66.97,
+          "likelihood": 61.9,
+          "confidence": 73
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.11,
+          "likelihood": 62.4,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13|E0|crystal palace|manchester united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.18,
+          "likelihood": 59.6,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13|E1|lincoln city|norwich city",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.92,
+          "likelihood": 62.4,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.26,
+          "likelihood": 63.9,
+          "confidence": 78
+        }
+      ]
+    }
+  ]
+}
