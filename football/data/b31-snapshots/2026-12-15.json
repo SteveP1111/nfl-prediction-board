@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-14T22:49:00+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-15|E2|barnsley|milton keynes dons",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.37,
+          "likelihood": 61.5,
+          "confidence": 77
+        }
+      ]
+    }
+  ]
+}
