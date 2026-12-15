@@ -1,0 +1,271 @@
+{
+  "b31Available": false,
+  "capturedAt": "2026-12-15T15:39:43.962080+00:00",
+  "date": "2026-12-15",
+  "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+  "games": [
+    {
+      "away": "Milton Keynes Dons",
+      "awayKey": "milton keynes dons",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-15",
+      "division": "E2",
+      "home": "Barnsley",
+      "homeKey": "barnsley",
+      "id": "2026-12-15|E2|barnsley|milton keynes dons",
+      "kickoff": "19:45",
+      "league": "League One",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.25612,
+        "expectedAway": 1.362,
+        "expectedHome": 1.366,
+        "expectedTotal": 2.729,
+        "goalBands": {
+          "0-1": 0.24352,
+          "2": 0.24313,
+          "3": 0.22113,
+          "4+": 0.29222
+        },
+        "markets": {
+          "away_win": 0.37069,
+          "btts": 0.55419,
+          "draw": 0.25661,
+          "home_win": 0.3727,
+          "no_btts": 0.44581,
+          "over25": 0.51335,
+          "over35": 0.29222,
+          "under25": 0.48665
+        },
+        "modalProbability": 0.12156,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 8,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.12156,
+            "score": "1-1"
+          },
+          {
+            "p": 0.08925,
+            "score": "1-0"
+          },
+          {
+            "p": 0.08896,
+            "score": "0-1"
+          },
+          {
+            "p": 0.08306,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08279,
+            "score": "1-2"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Oxford",
+      "awayKey": "oxford",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-15",
+      "division": "E2",
+      "home": "Doncaster",
+      "homeKey": "doncaster",
+      "id": "2026-12-15|E2|doncaster|oxford",
+      "kickoff": "19:45",
+      "league": "League One",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.2619,
+        "expectedAway": 1.38,
+        "expectedHome": 1.34,
+        "expectedTotal": 2.719,
+        "goalBands": {
+          "0-1": 0.24517,
+          "2": 0.24373,
+          "3": 0.22092,
+          "4+": 0.29017
+        },
+        "markets": {
+          "away_win": 0.3806,
+          "btts": 0.55232,
+          "draw": 0.25706,
+          "home_win": 0.36234,
+          "no_btts": 0.44768,
+          "over25": 0.5111,
+          "over35": 0.29017,
+          "under25": 0.4889
+        },
+        "modalProbability": 0.12184,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 8,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.12184,
+            "score": "1-1"
+          },
+          {
+            "p": 0.09094,
+            "score": "0-1"
+          },
+          {
+            "p": 0.08832,
+            "score": "1-0"
+          },
+          {
+            "p": 0.08404,
+            "score": "1-2"
+          },
+          {
+            "p": 0.08162,
+            "score": "2-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Notts County",
+      "awayKey": "notts county",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-15",
+      "division": "E2",
+      "home": "Peterboro",
+      "homeKey": "peterborough",
+      "id": "2026-12-15|E2|peterborough|notts county",
+      "kickoff": "19:45",
+      "league": "League One",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.31415,
+        "expectedAway": 1.158,
+        "expectedHome": 1.185,
+        "expectedTotal": 2.343,
+        "goalBands": {
+          "0-1": 0.32101,
+          "2": 0.2636,
+          "3": 0.20589,
+          "4+": 0.2095
+        },
+        "markets": {
+          "away_win": 0.353,
+          "btts": 0.47623,
+          "draw": 0.28054,
+          "home_win": 0.36646,
+          "no_btts": 0.52377,
+          "over25": 0.41539,
+          "over35": 0.2095,
+          "under25": 0.58461
+        },
+        "modalProbability": 0.13178,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 7,
+        "sampleHome": 9,
+        "topScores": [
+          {
+            "p": 0.13178,
+            "score": "1-1"
+          },
+          {
+            "p": 0.11381,
+            "score": "1-0"
+          },
+          {
+            "p": 0.11118,
+            "score": "0-1"
+          },
+          {
+            "p": 0.09602,
+            "score": "0-0"
+          },
+          {
+            "p": 0.0781,
+            "score": "2-1"
+          }
+        ]
+      }
+    },
+    {
+      "away": "Port Vale",
+      "awayKey": "port vale",
+      "b31": {
+        "qualifiers": [],
+        "status": "not-calculated"
+      },
+      "date": "2026-12-15",
+      "division": "E3",
+      "home": "Colchester",
+      "homeKey": "colchester united",
+      "id": "2026-12-15|E3|colchester united|port vale",
+      "kickoff": "19:45",
+      "league": "League Two",
+      "scoreline": {
+        "calibrated": false,
+        "cleanSheetRisk": 0.32746,
+        "expectedAway": 1.116,
+        "expectedHome": 1.495,
+        "expectedTotal": 2.611,
+        "goalBands": {
+          "0-1": 0.26526,
+          "2": 0.2504,
+          "3": 0.21794,
+          "4+": 0.26641
+        },
+        "markets": {
+          "away_win": 0.28322,
+          "btts": 0.52167,
+          "draw": 0.2577,
+          "home_win": 0.45908,
+          "no_btts": 0.47833,
+          "over25": 0.48434,
+          "over35": 0.26641,
+          "under25": 0.51566
+        },
+        "modalProbability": 0.12257,
+        "modalScore": "1-1",
+        "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+        "sampleAway": 9,
+        "sampleHome": 8,
+        "topScores": [
+          {
+            "p": 0.12257,
+            "score": "1-1"
+          },
+          {
+            "p": 0.10979,
+            "score": "1-0"
+          },
+          {
+            "p": 0.0916,
+            "score": "2-1"
+          },
+          {
+            "p": 0.08205,
+            "score": "2-0"
+          },
+          {
+            "p": 0.08201,
+            "score": "0-1"
+          }
+        ]
+      }
+    }
+  ],
+  "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
+  "status": "frozen-prekickoff",
+  "trainingCurrentCount": 1098
+}

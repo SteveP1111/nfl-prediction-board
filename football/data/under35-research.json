@@ -1,35 +1,35 @@
 {
   "byLeague": {
     "E0": {
-      "brier": 0.20853,
-      "hitRate": 0.7105,
-      "hits": 54,
-      "meanPredicted": 0.7001,
-      "n": 76,
+      "brier": 0.21211,
+      "hitRate": 0.6977,
+      "hits": 60,
+      "meanPredicted": 0.7008,
+      "n": 86,
       "pricedFixtures": 0
     },
     "E1": {
-      "brier": 0.21245,
-      "hitRate": 0.7,
-      "hits": 77,
-      "meanPredicted": 0.6767,
-      "n": 110,
+      "brier": 0.21342,
+      "hitRate": 0.6942,
+      "hits": 84,
+      "meanPredicted": 0.6769,
+      "n": 121,
       "pricedFixtures": 0
     },
     "E2": {
-      "brier": 0.18761,
-      "hitRate": 0.7722,
-      "hits": 61,
-      "meanPredicted": 0.6886,
-      "n": 79,
+      "brier": 0.19146,
+      "hitRate": 0.7582,
+      "hits": 69,
+      "meanPredicted": 0.6913,
+      "n": 91,
       "pricedFixtures": 0
     },
     "E3": {
-      "brier": 0.24094,
-      "hitRate": 0.6429,
-      "hits": 54,
-      "meanPredicted": 0.7338,
-      "n": 84,
+      "brier": 0.24896,
+      "hitRate": 0.625,
+      "hits": 60,
+      "meanPredicted": 0.7312,
+      "n": 96,
       "pricedFixtures": 0
     },
     "EC": {
@@ -47,65 +47,65 @@
     "verifiedResearchEdges": null
   },
   "exclusions": {
-    "not_settled": 65
+    "not_settled": 24
   },
   "minimumProbabilityThresholds": {
     "55": {
-      "brier": 0.21532,
-      "hitRate": 0.6914,
-      "hits": 298,
-      "meanPredicted": 0.6853,
-      "n": 431,
+      "brier": 0.21831,
+      "hitRate": 0.6828,
+      "hits": 325,
+      "meanPredicted": 0.6869,
+      "n": 476,
       "pricedFixtures": 0
     },
     "60": {
-      "brier": 0.21304,
-      "hitRate": 0.6997,
-      "hits": 275,
-      "meanPredicted": 0.6956,
-      "n": 393,
+      "brier": 0.21625,
+      "hitRate": 0.6911,
+      "hits": 302,
+      "meanPredicted": 0.6966,
+      "n": 437,
       "pricedFixtures": 0
     },
     "65": {
-      "brier": 0.21346,
-      "hitRate": 0.695,
-      "hits": 221,
-      "meanPredicted": 0.7116,
-      "n": 318,
+      "brier": 0.21677,
+      "hitRate": 0.6872,
+      "hits": 246,
+      "meanPredicted": 0.7117,
+      "n": 358,
       "pricedFixtures": 0
     },
     "70": {
-      "brier": 0.21383,
-      "hitRate": 0.6983,
-      "hits": 125,
+      "brier": 0.21644,
+      "hitRate": 0.6931,
+      "hits": 140,
       "meanPredicted": 0.7406,
-      "n": 179,
+      "n": 202,
       "pricedFixtures": 0
     },
     "75": {
-      "brier": 0.24224,
-      "hitRate": 0.6441,
-      "hits": 38,
-      "meanPredicted": 0.7783,
-      "n": 59,
+      "brier": 0.24629,
+      "hitRate": 0.6364,
+      "hits": 42,
+      "meanPredicted": 0.7785,
+      "n": 66,
       "pricedFixtures": 0
     },
     "80": {
-      "brier": 0.13734,
-      "hitRate": 0.8333,
-      "hits": 10,
-      "meanPredicted": 0.818,
-      "n": 12,
+      "brier": 0.12314,
+      "hitRate": 0.8571,
+      "hits": 12,
+      "meanPredicted": 0.8161,
+      "n": 14,
       "pricedFixtures": 0
     }
   },
   "model": "independent-scoreline-only",
   "overall": {
-    "brier": 0.21603,
-    "hitRate": 0.6879,
-    "hits": 302,
-    "meanPredicted": 0.6822,
-    "n": 439,
+    "brier": 0.2189,
+    "hitRate": 0.6798,
+    "hits": 329,
+    "meanPredicted": 0.684,
+    "n": 484,
     "pricedFixtures": 0
   },
   "status": "research_not_verified_edge",

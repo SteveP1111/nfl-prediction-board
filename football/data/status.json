@@ -1,17 +1,17 @@
 {
   "fixtureDateRange": [
-    "2026-12-10",
-    "2026-12-14"
+    "2026-12-15",
+    "2026-12-17"
   ],
-  "refreshed": "2026-12-14T22:24:23.869198+00:00",
+  "refreshed": "2026-12-15T15:39:43.962080+00:00",
   "resultsByLeague": {
-    "E0": 140,
-    "E1": 240,
-    "E2": 204,
-    "E3": 213,
+    "E0": 150,
+    "E1": 252,
+    "E2": 216,
+    "E3": 225,
     "EC": 255
   },
-  "resultsCount": 1052,
+  "resultsCount": 1098,
   "sources": [
     "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
     "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
