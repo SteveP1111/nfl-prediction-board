@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-17T22:56:00+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-18|EC|afc fylde|southend united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 66.19,
+          "likelihood": 62.0,
+          "confidence": 71
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.29,
+          "likelihood": 63.4,
+          "confidence": 74
+        }
+      ]
+    }
+  ]
+}
