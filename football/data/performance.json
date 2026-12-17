@@ -1,9 +1,9 @@
 {
   "b31FrozenMarkets": {
     "btts": {
-      "hitRate": 0.5556,
-      "selections": 63,
-      "wins": 35
+      "hitRate": 0.5625,
+      "selections": 64,
+      "wins": 36
     },
     "home_win": {
       "hitRate": 0.4444,
@@ -27,11 +27,11 @@
       "wins": 0
     },
     "E2": {
-      "total": 91,
+      "total": 94,
       "wins": 0
     },
     "E3": {
-      "total": 96,
+      "total": 97,
       "wins": 0
     },
     "EC": {
@@ -42,55 +42,55 @@
   "markets": {
     "away_win": {
       "brier": 0.1985,
-      "hitRate": 0.2831,
-      "hits": 137,
-      "predictions": 484
+      "hitRate": 0.2828,
+      "hits": 138,
+      "predictions": 488
     },
     "btts": {
       "brier": 0.2472,
-      "hitRate": 0.5682,
-      "hits": 275,
-      "predictions": 484
+      "hitRate": 0.5697,
+      "hits": 278,
+      "predictions": 488
     },
     "draw": {
       "brier": 0.1889,
       "hitRate": 0.2541,
-      "hits": 123,
-      "predictions": 484
+      "hits": 124,
+      "predictions": 488
     },
     "home_win": {
       "brier": 0.2411,
-      "hitRate": 0.4628,
-      "hits": 224,
-      "predictions": 484
+      "hitRate": 0.4631,
+      "hits": 226,
+      "predictions": 488
     },
     "no_btts": {
       "brier": 0.2472,
-      "hitRate": 0.4318,
-      "hits": 209,
-      "predictions": 484
+      "hitRate": 0.4303,
+      "hits": 210,
+      "predictions": 488
     },
     "over25": {
-      "brier": 0.2474,
-      "hitRate": 0.5372,
-      "hits": 260,
-      "predictions": 484
+      "brier": 0.2477,
+      "hitRate": 0.5369,
+      "hits": 262,
+      "predictions": 488
     },
     "over35": {
       "brier": 0.2189,
-      "hitRate": 0.3202,
-      "hits": 155,
-      "predictions": 484
+      "hitRate": 0.3197,
+      "hits": 156,
+      "predictions": 488
     },
     "under25": {
-      "brier": 0.2474,
-      "hitRate": 0.4628,
-      "hits": 224,
-      "predictions": 484
+      "brier": 0.2477,
+      "hitRate": 0.4631,
+      "hits": 226,
+      "predictions": 488
     }
   },
   "model": "INDEPENDENT_SCORELINE_V1_GITHUB",
-  "totalSettledGames": 484,
-  "totalSnapshots": 40,
-  "updated": "2026-12-16T15:55:30.405928+00:00"
+  "totalSettledGames": 488,
+  "totalSnapshots": 41,
+  "updated": "2026-12-17T01:54:08.761082+00:00"
 }
