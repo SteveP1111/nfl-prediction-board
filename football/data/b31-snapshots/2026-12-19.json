@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-19",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-18T22:52:00+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-19|E0|bournemouth|coventry city",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 63.5,
+          "likelihood": 56.2,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E0|manchester city|hull city",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 66.37,
+          "likelihood": 58.9,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E1|birmingham city|west ham united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 72.22,
+          "likelihood": 68.0,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 72.05,
+          "likelihood": 67.7,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E1|southampton|blackburn rovers",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 64.06,
+          "likelihood": 57.1,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E2|barnsley|huddersfield town",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 67.92,
+          "likelihood": 61.4,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E2|sheffield wednesday|luton town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.11,
+          "likelihood": 63.7,
+          "confidence": 78
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.33,
+          "likelihood": 61.4,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E2|blackpool|burton",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.97,
+          "likelihood": 61.5,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E2|stockport county|milton keynes dons",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.73,
+          "likelihood": 61.4,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E2|wycombe wanderers|doncaster rovers",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 71.75,
+          "likelihood": 65.7,
+          "confidence": 79
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.82,
+          "likelihood": 63.9,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E3|gillingham|cheltenham town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.29,
+          "likelihood": 62.3,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E3|newport county|oldham",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 66.55,
+          "likelihood": 58.6,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|E3|port vale|rotherham united",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 67.06,
+          "likelihood": 61.3,
+          "confidence": 74
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|EC|altrincham|boreham wood",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.49,
+          "likelihood": 64.7,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 71.67,
+          "likelihood": 67.0,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|EC|forest green rovers|scunthorpe united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.05,
+          "likelihood": 63.0,
+          "confidence": 74
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.79,
+          "likelihood": 64.5,
+          "confidence": 76
+        },
+        {
+          "key": "Home Win",
+          "score": 64.69,
+          "likelihood": 59.4,
+          "confidence": 71
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|EC|worthing|gateshead",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 67.98,
+          "likelihood": 64.4,
+          "confidence": 72
+        },
+        {
+          "key": "Home Win",
+          "score": 63.44,
+          "likelihood": 59.5,
+          "confidence": 68
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19|EC|tamworth|hartlepool united",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.19,
+          "likelihood": 64.2,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.8,
+          "likelihood": 62.9,
+          "confidence": 76
+        }
+      ]
+    }
+  ]
+}
+
