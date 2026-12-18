@@ -3,7 +3,7 @@
   "model_version": "4.13",
   "history": {
     "encoding": "per-snapshot-base64+gzip",
-    "last_staging_sha256": "097968bebfc0ec976d2179a5d1e3fbe4474ec3ec7c1217d054bdda1ad087f369",
+    "last_staging_sha256": "6f6361744858cb0dd923821360dff18827fe4ba217ac5b471d6de4fd686bbe02",
     "snapshot_count": 15,
     "snapshots": [
       {
