@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-20",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-19T23:02:00+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-20|E0|brighton and hove albion|ipswich town",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 68.06,
+          "likelihood": 61.0,
+          "confidence": 77
+        },
+        {
+          "key": "Home Win",
+          "score": 68.93,
+          "likelihood": 63.8,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20|E0|arsenal|manchester united",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 69.06,
+          "likelihood": 65.5,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20|EC|fc halifax town|solihull moors",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.1,
+          "likelihood": 64.8,
+          "confidence": 74
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.13,
+          "likelihood": 69.3,
+          "confidence": 71
+        },
+        {
+          "key": "Home Win",
+          "score": 61.04,
+          "likelihood": 54.7,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20|EC|wealdstone|barrow",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 71.71,
+          "likelihood": 68.7,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 72.53,
+          "likelihood": 70.2,
+          "confidence": 75
+        }
+      ]
+    }
+  ]
+}
