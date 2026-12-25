@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-26",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-25T22:31:29+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-26|E0|tottenham|bournemouth",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.01,
+          "likelihood": 60.3,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E1|bolton|burnley",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 72.24,
+          "likelihood": 68,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.46,
+          "likelihood": 66.4,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E1|cardiff|millwall",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 72.66,
+          "likelihood": 68.8,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 72.44,
+          "likelihood": 69.2,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E1|west ham|norwich",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 71.65,
+          "likelihood": 66.3,
+          "confidence": 78
+        },
+        {
+          "key": "Over 2.5",
+          "score": 71.37,
+          "likelihood": 65.8,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E1|wolverhampton wanderers|swansea",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.1,
+          "likelihood": 61.4,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E2|huddersfield town|blackpool",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 67.26,
+          "likelihood": 63.9,
+          "confidence": 71
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E2|leicester|afc wimbledon",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 64.55,
+          "likelihood": 56.1,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E2|luton town|bromley",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.09,
+          "likelihood": 61.4,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E3|barnet|colchester united",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 68.71,
+          "likelihood": 63.4,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E3|cheltenham town|port vale",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.63,
+          "likelihood": 59.7,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E3|exeter|newport county",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 64.3,
+          "likelihood": 56.3,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|E3|rotherham united|rochdale",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.83,
+          "likelihood": 65.6,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 68.39,
+          "likelihood": 62.2,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|eastleigh|worthing",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 71.58,
+          "likelihood": 71.2,
+          "confidence": 72
+        },
+        {
+          "key": "Over 2.5",
+          "score": 71.16,
+          "likelihood": 70.3,
+          "confidence": 72
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|barrow|fylde",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.3,
+          "likelihood": 64.2,
+          "confidence": 73
+        },
+        {
+          "key": "Over 2.5",
+          "score": 67.74,
+          "likelihood": 63.2,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|boreham wood|wealdstone",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.05,
+          "likelihood": 64,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 72.44,
+          "likelihood": 69.2,
+          "confidence": 76
+        },
+        {
+          "key": "Home Win",
+          "score": 64.96,
+          "likelihood": 60.6,
+          "confidence": 70
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|harrogate|fc halifax town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.94,
+          "likelihood": 62.1,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|scunthorpe|altrincham",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.43,
+          "likelihood": 63.6,
+          "confidence": 74
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.02,
+          "likelihood": 63.2,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|solihull|tamworth",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 71.03,
+          "likelihood": 67.5,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 71.24,
+          "likelihood": 67.8,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26|EC|southend united|hornchurch",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.29,
+          "likelihood": 63.4,
+          "confidence": 74
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.67,
+          "likelihood": 67.6,
+          "confidence": 74
+        },
+        {
+          "key": "Home Win",
+          "score": 65.93,
+          "likelihood": 60.8,
+          "confidence": 72
+        }
+      ]
+    }
+  ]
+}
