@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-26T22:34:27+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-27|E0|coventry|chelsea",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.31,
+          "likelihood": 65,
+          "confidence": 72
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.14,
+          "likelihood": 66.7,
+          "confidence": 74
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27|E0|manchester united|nott m forest",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.6,
+          "likelihood": 65.7,
+          "confidence": 74
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.03,
+          "likelihood": 65.5,
+          "confidence": 73
+        }
+      ]
+    }
+  ]
+}
