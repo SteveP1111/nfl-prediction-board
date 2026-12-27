@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-28",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-27T22:33:08+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-28|EC|carlisle|hartlepool united",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 72.49,
+          "likelihood": 68.5,
+          "confidence": 77
+        },
+        {
+          "key": "BTTS",
+          "score": 71.49,
+          "likelihood": 66.7,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28|EC|woking|yeovil",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 71.38,
+          "likelihood": 66.5,
+          "confidence": 77
+        },
+        {
+          "key": "BTTS",
+          "score": 69.98,
+          "likelihood": 65.6,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28|EC|sutton|southend united",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 69.8,
+          "likelihood": 64.5,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28|EC|fc halifax town|scunthorpe",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 68.73,
+          "likelihood": 64.2,
+          "confidence": 74
+        },
+        {
+          "key": "Home Win",
+          "score": 67.21,
+          "likelihood": 63.8,
+          "confidence": 71
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28|EC|altrincham|barrow",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.93,
+          "likelihood": 62.1,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28|EC|fylde|gateshead",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 64.58,
+          "likelihood": 60.7,
+          "confidence": 69
+        }
+      ]
+    }
+  ]
+}
