@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-29",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-28T22:33:42+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-29|E1|birmingham|cardiff",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 71.75,
+          "likelihood": 65.7,
+          "confidence": 79
+        },
+        {
+          "key": "BTTS",
+          "score": 70.93,
+          "likelihood": 65.7,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|E2|stockport county|huddersfield town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.49,
+          "likelihood": 65,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.15,
+          "likelihood": 62.8,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|EC|forest green|solihull",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.46,
+          "likelihood": 68.1,
+          "confidence": 73
+        },
+        {
+          "key": "BTTS",
+          "score": 69.81,
+          "likelihood": 66.9,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|EC|wealdstone|eastleigh",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 70.09,
+          "likelihood": 64.3,
+          "confidence": 77
+        },
+        {
+          "key": "Over 2.5",
+          "score": 69.98,
+          "likelihood": 63.5,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|E2|barnsley|burton",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.55,
+          "likelihood": 62.4,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|E3|port vale|bristol rovers",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 68.03,
+          "likelihood": 63.7,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|E3|crewe|tranmere rovers",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.65,
+          "likelihood": 60.3,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|E3|accrington stanley|rotherham united",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.65,
+          "likelihood": 59.6,
+          "confidence": 73
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29|E3|grimsby town|oldham",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.03,
+          "likelihood": 58.6,
+          "confidence": 73
+        }
+      ]
+    }
+  ]
+}
