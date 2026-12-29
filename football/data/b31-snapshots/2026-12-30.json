@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-29T22:27:26+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2026-12-30|E0|crystal palace|bournemouth",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.79,
+          "likelihood": 64.8,
+          "confidence": 78
+        },
+        {
+          "key": "BTTS",
+          "score": 70.38,
+          "likelihood": 64.1,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30|E0|manchester united|sunderland",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.11,
+          "likelihood": 60.7,
+          "confidence": 75
+        },
+        {
+          "key": "Over 2.5",
+          "score": 67.02,
+          "likelihood": 59.9,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30|E0|newcastle|nott m forest",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.04,
+          "likelihood": 59.4,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30|E0|ipswich town|chelsea",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 66.54,
+          "likelihood": 58.6,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30|E0|coventry|brentford",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 66.11,
+          "likelihood": 58.5,
+          "confidence": 76
+        }
+      ]
+    }
+  ]
+}
