@@ -3,8 +3,8 @@
   "model_version": "4.13",
   "history": {
     "encoding": "per-snapshot-base64+gzip",
-    "last_staging_sha256": "5dd1b1219858a5152ee4da88a7f77f8af2c93afd554e6b0bb023e703371f807f",
-    "snapshot_count": 16,
+    "last_staging_sha256": "f990251a65d6391a7f9e454009f96e3301a02d45bd79c4b610d48287661485b5",
+    "snapshot_count": 17,
     "snapshots": [
       {
         "id": "2026-W1-05:00-2026-09-15T05:00:00+01:00",
@@ -229,6 +229,20 @@
         "games": 16,
         "props": 480,
         "tds": 100
+      },
+      {
+        "id": "2026-W17-dry-run-2026-12-29T07:43:39.906334+00:00",
+        "season": 2026,
+        "week": 17,
+        "slot": "dry-run",
+        "capturedAt": "2026-12-29T07:43:39.906334+00:00",
+        "path": "data/snapshots/2a2bc7bf0c8dfef40af7df049a291f67362b47e9048079a68defb3a69a9c8fdc.txt",
+        "sha256": "2a2bc7bf0c8dfef40af7df049a291f67362b47e9048079a68defb3a69a9c8fdc",
+        "uncompressed_bytes": 399082,
+        "encoded_bytes": 57984,
+        "games": 16,
+        "props": 480,
+        "tds": 100
       }
     ]
   },
@@ -239,7 +253,7 @@
   ],
   "market_policy": "Sportsbook lines are comparison-only and do not influence model projections.",
   "publication_filter": "All games; top 50 rated player props; every market-lined prop; all Tackles + assists projections; all touchdown candidates per snapshot. Remaining unfiltered model history retained privately.",
-  "published_version": "2026-12-29T005703-091252-0000",
+  "published_version": "2026-12-29T074339-906334-0000",
   "weekly_reviews": [
     {
       "as_of": "2026-09-10T15:00:00+01:00",
@@ -14412,6 +14426,333 @@
           "total_pick": "—",
           "total_result": null,
           "projected_total": 36.4
+        }
+      ]
+    },
+    {
+      "type": "weekly_model_review",
+      "review_scope": "game_lines_final",
+      "status": "final",
+      "season": 2026,
+      "week": 16,
+      "as_of": "2026-12-29T00:57:03.091252+00:00",
+      "model_version": "4.13",
+      "authoritative_snapshot_id": "2026-W16-05:00-2026-12-29T00:57:03.091252+00:00",
+      "forecast_policy": "Frozen pregame projections graded without revision.",
+      "summary": "Automatic final game-line review for 2026 Week 16. Winner, spread and total outcomes are graded from the frozen predictions once all scheduled game scores are available.",
+      "authoritative_metrics": {
+        "winner": {
+          "correct": 11,
+          "miss": 5,
+          "push": 0,
+          "decisions": 16,
+          "hit_rate_pct": 68.8
+        },
+        "spread": {
+          "correct": 0,
+          "miss": 0,
+          "push": 0,
+          "decisions": 0,
+          "hit_rate_pct": null
+        },
+        "total": {
+          "correct": 0,
+          "miss": 0,
+          "push": 0,
+          "decisions": 0,
+          "hit_rate_pct": null
+        }
+      },
+      "game_outcomes": {
+        "win:2026_16_HOU_PHI": {
+          "result": "Correct",
+          "actual": "HOU 17 · PHI 13"
+        },
+        "win:2026_16_GB_CHI": {
+          "result": "Correct",
+          "actual": "GB 19 · CHI 21"
+        },
+        "win:2026_16_BUF_DEN": {
+          "result": "Miss",
+          "actual": "BUF 24 · DEN 20"
+        },
+        "win:2026_16_LA_SEA": {
+          "result": "Correct",
+          "actual": "LA 13 · SEA 20"
+        },
+        "win:2026_16_CIN_IND": {
+          "result": "Miss",
+          "actual": "CIN 41 · IND 23"
+        },
+        "win:2026_16_WAS_MIN": {
+          "result": "Miss",
+          "actual": "WAS 17 · MIN 10"
+        },
+        "win:2026_16_ARI_NO": {
+          "result": "Correct",
+          "actual": "ARI 16 · NO 41"
+        },
+        "win:2026_16_CAR_PIT": {
+          "result": "Correct",
+          "actual": "CAR 16 · PIT 6"
+        },
+        "win:2026_16_CLE_BAL": {
+          "result": "Correct",
+          "actual": "CLE 20 · BAL 23"
+        },
+        "win:2026_16_LAC_MIA": {
+          "result": "Correct",
+          "actual": "LAC 22 · MIA 20"
+        },
+        "win:2026_16_NE_NYJ": {
+          "result": "Correct",
+          "actual": "NE 0 · NYJ 34"
+        },
+        "win:2026_16_TB_ATL": {
+          "result": "Correct",
+          "actual": "TB 26 · ATL 9"
+        },
+        "win:2026_16_TEN_LV": {
+          "result": "Miss",
+          "actual": "TEN 10 · LV 16"
+        },
+        "win:2026_16_SF_KC": {
+          "result": "Miss",
+          "actual": "SF 9 · KC 20"
+        },
+        "win:2026_16_JAX_DAL": {
+          "result": "Correct",
+          "actual": "JAX 30 · DAL 24"
+        },
+        "win:2026_16_NYG_DET": {
+          "result": "Correct",
+          "actual": "NYG 10 · DET 17"
+        }
+      },
+      "games": [
+        {
+          "game_id": "2026_16_HOU_PHI",
+          "away": "HOU",
+          "home": "PHI",
+          "final": "HOU 17 · PHI 13",
+          "actual_total": 30,
+          "winner_pick": "HOU",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 37.4
+        },
+        {
+          "game_id": "2026_16_GB_CHI",
+          "away": "GB",
+          "home": "CHI",
+          "final": "GB 19 · CHI 21",
+          "actual_total": 40,
+          "winner_pick": "CHI",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 53.4
+        },
+        {
+          "game_id": "2026_16_BUF_DEN",
+          "away": "BUF",
+          "home": "DEN",
+          "final": "BUF 24 · DEN 20",
+          "actual_total": 44,
+          "winner_pick": "DEN",
+          "winner_result": "Miss",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 55.8
+        },
+        {
+          "game_id": "2026_16_LA_SEA",
+          "away": "LA",
+          "home": "SEA",
+          "final": "LA 13 · SEA 20",
+          "actual_total": 33,
+          "winner_pick": "SEA",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 45.5
+        },
+        {
+          "game_id": "2026_16_CIN_IND",
+          "away": "CIN",
+          "home": "IND",
+          "final": "CIN 41 · IND 23",
+          "actual_total": 64,
+          "winner_pick": "IND",
+          "winner_result": "Miss",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 46.3
+        },
+        {
+          "game_id": "2026_16_WAS_MIN",
+          "away": "WAS",
+          "home": "MIN",
+          "final": "WAS 17 · MIN 10",
+          "actual_total": 27,
+          "winner_pick": "MIN",
+          "winner_result": "Miss",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 41.4
+        },
+        {
+          "game_id": "2026_16_ARI_NO",
+          "away": "ARI",
+          "home": "NO",
+          "final": "ARI 16 · NO 41",
+          "actual_total": 57,
+          "winner_pick": "NO",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 52.2
+        },
+        {
+          "game_id": "2026_16_CAR_PIT",
+          "away": "CAR",
+          "home": "PIT",
+          "final": "CAR 16 · PIT 6",
+          "actual_total": 22,
+          "winner_pick": "CAR",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 47.8
+        },
+        {
+          "game_id": "2026_16_CLE_BAL",
+          "away": "CLE",
+          "home": "BAL",
+          "final": "CLE 20 · BAL 23",
+          "actual_total": 43,
+          "winner_pick": "BAL",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 42.1
+        },
+        {
+          "game_id": "2026_16_LAC_MIA",
+          "away": "LAC",
+          "home": "MIA",
+          "final": "LAC 22 · MIA 20",
+          "actual_total": 42,
+          "winner_pick": "LAC",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 43.8
+        },
+        {
+          "game_id": "2026_16_NE_NYJ",
+          "away": "NE",
+          "home": "NYJ",
+          "final": "NE 0 · NYJ 34",
+          "actual_total": 34,
+          "winner_pick": "NYJ",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 43.5
+        },
+        {
+          "game_id": "2026_16_TB_ATL",
+          "away": "TB",
+          "home": "ATL",
+          "final": "TB 26 · ATL 9",
+          "actual_total": 35,
+          "winner_pick": "TB",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 45.9
+        },
+        {
+          "game_id": "2026_16_TEN_LV",
+          "away": "TEN",
+          "home": "LV",
+          "final": "TEN 10 · LV 16",
+          "actual_total": 26,
+          "winner_pick": "TEN",
+          "winner_result": "Miss",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 50.2
+        },
+        {
+          "game_id": "2026_16_SF_KC",
+          "away": "SF",
+          "home": "KC",
+          "final": "SF 9 · KC 20",
+          "actual_total": 29,
+          "winner_pick": "SF",
+          "winner_result": "Miss",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 44.3
+        },
+        {
+          "game_id": "2026_16_JAX_DAL",
+          "away": "JAX",
+          "home": "DAL",
+          "final": "JAX 30 · DAL 24",
+          "actual_total": 54,
+          "winner_pick": "JAX",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 48.3
+        },
+        {
+          "game_id": "2026_16_NYG_DET",
+          "away": "NYG",
+          "home": "DET",
+          "final": "NYG 10 · DET 17",
+          "actual_total": 27,
+          "winner_pick": "DET",
+          "winner_result": "Correct",
+          "spread_pick": "—",
+          "spread_result": null,
+          "total_pick": "—",
+          "total_result": null,
+          "projected_total": 48.4
         }
       ]
     }
