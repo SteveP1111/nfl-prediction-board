@@ -1,10 +1,18 @@
 {
-  "version": "2026-12-30T072240-493943-0000",
+  "version": "2026-12-30T224408-806634-0000",
   "model_version": "4.13",
   "mode": "upsert",
-  "payload_sha256": "45388ea4ce5ac3a05d8b8c6103a60dea101553d889b3e4a1ac352bef00d71ef7",
+  "payload_sha256": "9eafc8f560b35ea0676306d12ed1a193068c409e3d7ff8cdde53dcc1a96a7909",
   "snapshot_parts": [
-    "snapshot-001.json",
-    "snapshot-002.json"
+    "snapshot-001-part-001.json",
+    "snapshot-001-part-002.json",
+    "snapshot-001-part-003.json",
+    "snapshot-001-part-004.json",
+    "snapshot-001-part-005.json",
+    "snapshot-002-part-001.json",
+    "snapshot-002-part-002.json",
+    "snapshot-002-part-003.json",
+    "snapshot-002-part-004.json",
+    "snapshot-002-part-005.json"
   ]
 }
