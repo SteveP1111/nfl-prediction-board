@@ -3,7 +3,7 @@
   "model_version": "4.13",
   "history": {
     "encoding": "per-snapshot-base64+gzip",
-    "last_staging_sha256": "45388ea4ce5ac3a05d8b8c6103a60dea101553d889b3e4a1ac352bef00d71ef7",
+    "last_staging_sha256": "9eafc8f560b35ea0676306d12ed1a193068c409e3d7ff8cdde53dcc1a96a7909",
     "snapshot_count": 17,
     "snapshots": [
       {
@@ -222,8 +222,8 @@
         "week": 16,
         "slot": "05:00",
         "capturedAt": "2026-12-29T00:57:03.091252+00:00",
-        "path": "data/snapshots/356aedde69291556fa2ef8afc004b38a8b19bf93626c0059c73c25ef051ed91f.txt",
-        "sha256": "356aedde69291556fa2ef8afc004b38a8b19bf93626c0059c73c25ef051ed91f",
+        "path": "data/snapshots/054d3d2807bdeca444c7a28b52cc1f6fff97e29ffc5fce744210f245a5f4ab3f.txt",
+        "sha256": "054d3d2807bdeca444c7a28b52cc1f6fff97e29ffc5fce744210f245a5f4ab3f",
         "uncompressed_bytes": 564793,
         "encoded_bytes": 74012,
         "games": 16,
@@ -231,15 +231,15 @@
         "tds": 100
       },
       {
-        "id": "2026-W17-dry-run-2026-12-30T07:22:40.493943+00:00",
+        "id": "2026-W17-dry-run-2026-12-30T22:44:08.806634+00:00",
         "season": 2026,
         "week": 17,
         "slot": "dry-run",
-        "capturedAt": "2026-12-30T07:22:40.493943+00:00",
-        "path": "data/snapshots/5f07e85c147abd9b45e16484f4fa85a77a3af1312dcbec8fbce17cec6fd9a711.txt",
-        "sha256": "5f07e85c147abd9b45e16484f4fa85a77a3af1312dcbec8fbce17cec6fd9a711",
-        "uncompressed_bytes": 399218,
-        "encoded_bytes": 57972,
+        "capturedAt": "2026-12-30T22:44:08.806634+00:00",
+        "path": "data/snapshots/625ab4bf8adbc36d60ba987fecde78af0ad819f5e227de1964da9b2077f522d9.txt",
+        "sha256": "625ab4bf8adbc36d60ba987fecde78af0ad819f5e227de1964da9b2077f522d9",
+        "uncompressed_bytes": 399329,
+        "encoded_bytes": 57988,
         "games": 16,
         "props": 480,
         "tds": 100
@@ -253,7 +253,7 @@
   ],
   "market_policy": "Sportsbook lines are comparison-only and do not influence model projections.",
   "publication_filter": "All games; top 50 rated player props; every market-lined prop; all Tackles + assists projections; all touchdown candidates per snapshot. Remaining unfiltered model history retained privately.",
-  "published_version": "2026-12-30T072240-493943-0000",
+  "published_version": "2026-12-30T224408-806634-0000",
   "weekly_reviews": [
     {
       "as_of": "2026-09-10T15:00:00+01:00",
