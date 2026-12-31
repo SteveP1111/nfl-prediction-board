@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-01",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2026-12-31T22:34:06+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2027-01-01|E1|southampton|cardiff",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.1,
+          "likelihood": 63.6,
+          "confidence": 78
+        },
+        {
+          "key": "BTTS",
+          "score": 69.82,
+          "likelihood": 62.5,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E1|wrexham|bolton",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 69.42,
+          "likelihood": 61.9,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E1|bristol city|west ham",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 68.83,
+          "likelihood": 62.2,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E1|middlesbrough|preston",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.78,
+          "likelihood": 60.3,
+          "confidence": 80
+        },
+        {
+          "key": "Home Win",
+          "score": 63.06,
+          "likelihood": 57.4,
+          "confidence": 70
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E3|accrington stanley|shrewsbury town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.68,
+          "likelihood": 60.7,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E2|sheffield wednesday|huddersfield town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.41,
+          "likelihood": 62.2,
+          "confidence": 76
+        },
+        {
+          "key": "Over 2.5",
+          "score": 66.81,
+          "likelihood": 59.6,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E2|wycombe|leicester",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.91,
+          "likelihood": 60.1,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E2|barnsley|notts county",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 67.05,
+          "likelihood": 60,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E3|colchester united|rotherham united",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.57,
+          "likelihood": 56.6,
+          "confidence": 78
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E3|port vale|fleetwood town",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.55,
+          "likelihood": 57.1,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01|E3|walsall|cheltenham town",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 65.1,
+          "likelihood": 58.1,
+          "confidence": 74
+        }
+      ]
+    }
+  ]
+}
