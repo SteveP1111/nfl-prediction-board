@@ -348,5 +348,12 @@
     "markets": 56,
     "settled": 7,
     "wins": 25
+  },
+  {
+    "date": "2027-01-01",
+    "games": 32,
+    "markets": 0,
+    "settled": 0,
+    "wins": 0
   }
 ]
