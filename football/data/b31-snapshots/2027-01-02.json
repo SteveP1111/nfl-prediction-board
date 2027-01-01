@@ -1,0 +1,155 @@
+{
+  "date": "2027-01-02",
+  "status": "frozen-prekickoff",
+  "capturedAt": "2027-01-01T22:31:31+00:00",
+  "model": "B3.1-model-b-lineage",
+  "fixtures": [
+    {
+      "id": "2027-01-02|EC|fc halifax town|southend united",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 73.34,
+          "likelihood": 68.4,
+          "confidence": 79
+        },
+        {
+          "key": "BTTS",
+          "score": 71.91,
+          "likelihood": 68.2,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|EC|carlisle|solihull",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 72.56,
+          "likelihood": 73.1,
+          "confidence": 72
+        },
+        {
+          "key": "BTTS",
+          "score": 70.09,
+          "likelihood": 66.6,
+          "confidence": 74
+        },
+        {
+          "key": "Home Win",
+          "score": 62.33,
+          "likelihood": 58.3,
+          "confidence": 67
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|E0|arsenal|ipswich town",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 70.87,
+          "likelihood": 68.9,
+          "confidence": 73
+        },
+        {
+          "key": "Over 2.5",
+          "score": 70.28,
+          "likelihood": 65.4,
+          "confidence": 76
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|EC|woking|scunthorpe",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 70.17,
+          "likelihood": 65.2,
+          "confidence": 76
+        },
+        {
+          "key": "BTTS",
+          "score": 70.14,
+          "likelihood": 65.1,
+          "confidence": 76
+        },
+        {
+          "key": "Home Win",
+          "score": 62.46,
+          "likelihood": 57.1,
+          "confidence": 69
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|EC|wealdstone|aldershot",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 69.53,
+          "likelihood": 63.4,
+          "confidence": 77
+        },
+        {
+          "key": "BTTS",
+          "score": 69.49,
+          "likelihood": 64.7,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|E0|brentford|crystal palace",
+      "qualifiers": [
+        {
+          "key": "Over 2.5",
+          "score": 68.38,
+          "likelihood": 61.5,
+          "confidence": 77
+        },
+        {
+          "key": "BTTS",
+          "score": 66.77,
+          "likelihood": 58.9,
+          "confidence": 77
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|E2|plymouth argyle|luton town",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 68.29,
+          "likelihood": 60.1,
+          "confidence": 79
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|E0|brighton and hove albion|manchester united",
+      "qualifiers": [
+        {
+          "key": "Home Win",
+          "score": 66.34,
+          "likelihood": 59.5,
+          "confidence": 75
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02|EC|worthing|kidderminster",
+      "qualifiers": [
+        {
+          "key": "BTTS",
+          "score": 64.82,
+          "likelihood": 62.8,
+          "confidence": 67
+        }
+      ]
+    }
+  ]
+}
